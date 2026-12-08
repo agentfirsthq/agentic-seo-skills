@@ -1,0 +1,50 @@
+{
+  "name": "agentic-seo-skills",
+  "owner": {
+    "name": "agentfirsthq"
+  },
+  "metadata": {
+    "description": "Open SEO and AI-search skills for coding agents: technical audits, on-page fixes, content, schema, AI crawler access and AI visibility.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agentic-seo",
+      "description": "30 SEO and AI-search skills. Free data first: the site's HTML, robots, sitemaps, PageSpeed, web search; DataForSEO and AI engine APIs optional.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/site-context",
+        "./skills/verify-findings",
+        "./skills/seo-audit",
+        "./skills/crawl-index",
+        "./skills/rendering",
+        "./skills/robots-sitemap",
+        "./skills/page-speed",
+        "./skills/hreflang",
+        "./skills/site-migration",
+        "./skills/pre-launch",
+        "./skills/page-audit",
+        "./skills/title-meta",
+        "./skills/schema",
+        "./skills/images",
+        "./skills/internal-links",
+        "./skills/site-architecture",
+        "./skills/keyword-research",
+        "./skills/keyword-map",
+        "./skills/content-brief",
+        "./skills/content-writer",
+        "./skills/content-refresh",
+        "./skills/competitor-gap",
+        "./skills/comparison-pages",
+        "./skills/programmatic-pages",
+        "./skills/trust-signals",
+        "./skills/ai-crawler-access",
+        "./skills/citability",
+        "./skills/ai-visibility",
+        "./skills/brand-entity",
+        "./skills/link-earning"
+      ]
+    }
+  ]
+}
