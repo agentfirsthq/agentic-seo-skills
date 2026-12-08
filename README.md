@@ -9,6 +9,8 @@
 [![validate](https://github.com/agentfirsthq/agentic-seo-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/agentfirsthq/agentic-seo-skills/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+Website: [seoagentmcp.com/skills](https://seoagentmcp.com/skills/), with all 30 skills by group, a sample audit report and the install commands.
+
 The skills use the open [Agent Skills](https://agentskills.io/specification) format.
 
 They need nothing but the site. Free data first: the site's own HTML, robots.txt, sitemaps, PageSpeed and CrUX, the agent's web search, answers collected from AI engines. DataForSEO and AI engine API keys are optional.
@@ -112,6 +114,7 @@ Every skill follows the same [design rules](docs/design-rules.md):
 
 ## Docs
 
+- [Agentic SEO Skills on seoagentmcp.com](https://seoagentmcp.com/skills/): every skill, a sample audit report, data sources
 - [Design rules](docs/design-rules.md) and the [lessons](docs/lessons.md) behind them
 - [Report format](docs/report-format.md)
 - [The `.seo/` workspace](docs/workspace.md)
