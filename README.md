@@ -1,3 +1,5 @@
+![Agentic SEO Skills: 30 SEO and AI search skills for Claude Code, Codex, Cursor and Gemini CLI. An seo-audit run with findings, Core Web Vitals and AI visibility](docs/cover.webp)
+
 # Agentic SEO Skills
 
 **Open-source SEO and AI search (GEO / AEO) skills for Claude Code, Codex, Cursor, Gemini CLI and any agent that reads `SKILL.md`.**
